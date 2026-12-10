@@ -34,3 +34,5 @@ sha256sum -c MANIFEST.sha256
 ```
 
 Source code, EvoTrace skills, manuscripts, figure images, raw-run archives, model outputs, logs and review records are not included. This release supports numerical inspection and replotting from final plotting tables; it is not a complete upstream reproduction package.
+
+Following completion of peer review, the complete EvoTrace codebase and the code for its constituent agents will be made publicly available.
